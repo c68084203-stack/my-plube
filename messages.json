@@ -1,0 +1,19 @@
+{
+  "appTitle": {
+    "message": "ShuDaYe",
+    "description": "Title of the extension"
+  },
+  "appDesc": {
+    "message": "ShuDaYe analyzes bloggers, video, and comments to help users refine marketing strategies.",
+    "description": "Description of the extension"
+  },
+  "shuNotificationMessage": {
+    "message": "Shu Notification Message"
+  },
+  "errorPrompt": {
+    "message": "Error Prompt"
+  },
+  "executionSuccessDataSyncing": {
+    "message": "Execution Successful, Data is Syncing"
+  }
+}
